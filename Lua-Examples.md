@@ -1,5 +1,3 @@
-# Examples
-
 ## Example Scenes
 
 The following Lua code creates a scene containing a red cube and a point light:
