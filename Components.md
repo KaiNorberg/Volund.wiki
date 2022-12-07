@@ -1,4 +1,6 @@
-## Adding Components
+## Component Manipulation
+
+### Adding Components
 
 Components are added by calling the Entity:AddComponent function therefore in order to add a Transform component to an Entity called X one may write the following:
 
@@ -6,7 +8,7 @@ Components are added by calling the Entity:AddComponent function therefore in or
 
 The Entity:AddComponent function takes in two arguments, the first argument is the type of component to be added and the second argument is a table containing variables used to construct the new component. The table contents depend on the component type and not all variables need to be specified.
 
-## Getting Components
+### Getting Components
 
 Components can be retrieved by calling the Entity:GetComponent function therefore in order to retrieve the first Transform component of Entity X one may write the following:
 
@@ -14,10 +16,12 @@ Components can be retrieved by calling the Entity:GetComponent function therefor
 
 The Entity:GetComponent function takes in two arguments, the first argument is the type of component to be added and the second argument is the index of the component to be retrieved. The second argument is optional.
 
-## Removing Components
+### Removing Components
 
 Components can be removed by calling the Entity:RemoveComponent function therefore in order to remove the first Transform component of Entity X one may write the following:
 
 ```X:RemoveComponent(Component.TRANSFORM, 0)```
 
 The Entity:RemoveComponent function takes in two arguments, the first argument is the type of component to be removed and the second argument is the index of the component to be removed. The second argument is optional.
+
+## Component Types
