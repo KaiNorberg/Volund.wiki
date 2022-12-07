@@ -2,7 +2,8 @@
 
 The following Lua code creates a scene containing a red cube and a point light:
 
-```RedMaterial = Material:new("Simple.vshader")
+```java
+RedMaterial = Material:new("Simple.vshader")
 RedMaterial:SetVec3("Color", Vec3:new(1.0, 0.0, 0.0))
 
 CubeMesh = Mesh:new("Cube.obj")
@@ -21,3 +22,4 @@ PointLight = Entity:new()
 
 PointLight:AddComponent(Component.TRANSFORM, {Position = Vec3:new(0.0, 5.0, 5.0)})
 PointLight:AddComponent(Component.POINT_LIGHT, {Brightness = 1.0, Color = Vec3:new(1.0, 1.0, 1.0)})
+```
