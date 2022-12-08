@@ -3,7 +3,9 @@
 The following Lua code creates a scene containing a red cube and a point light:
 
 ```java
-RedMaterial = Material:new("Simple.vshader")
+SimpleShader = Shader:new("Simple.vshader")
+
+RedMaterial = Material:new(SimpleShader)
 RedMaterial:SetVec3("Color", Vec3:new(1.0, 0.0, 0.0))
 
 CubeMesh = Mesh:new("Cube.obj")
