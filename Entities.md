@@ -6,6 +6,7 @@ To create an Entity called X the following can be written:
 X = Entity:new()
 ```
 ### Deleting Entities
+
 To delete an Entity called X the following can be written:
 
 ```java
@@ -13,7 +14,7 @@ X:Destroy()
 ```
 ### Adding Components
 
-Components are added by calling the Entity:AddComponent function therefore in order to add a Transform component to an Entity called X one may write the following:
+To add a Transform component to an Entity called X one may write the following:
 
 ```java
 X:AddComponent(Component.TRANSFORM, {Position = Vec3:new(0.0, 2.0, 10.0)})
@@ -23,7 +24,7 @@ The Entity:AddComponent function takes in two arguments, the first argument is t
 
 ### Getting Components
 
-Components can be retrieved by calling the Entity:GetComponent function therefore in order to retrieve the first Transform component of Entity X one may write the following:
+To retrieve the first Transform component of an Entity X one may write the following:
 
 ```java
 Component = X:GetComponent(Component.TRANSFORM, 0)
@@ -33,7 +34,7 @@ The Entity:GetComponent function takes in two arguments, the first argument is t
 
 ### Removing Components
 
-Components can be removed by calling the Entity:RemoveComponent function therefore in order to remove the first Transform component of Entity X one may write the following:
+To remove the first Transform component of an Entity X one may write the following:
 
 ```java
 X:RemoveComponent(Component.TRANSFORM, 0)
