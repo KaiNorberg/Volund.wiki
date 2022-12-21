@@ -20,7 +20,10 @@ To add a Transform component to an Entity called X one may write the following:
 X:AddComponent(Component.TRANSFORM, {Position = Vec3:new(0.0, 2.0, 10.0)})
 ```
 
-The Entity:AddComponent function takes in two arguments, the first argument is the type of component to be added and the second argument is a table containing variables used to construct the new component. The table contents depend on the component type and not all variables need to be specified.
+The Entity:AddComponent function takes two arguments:
+
+ * The first argument is the type of component to be added.
+ * The second argument is a table containing variables used to construct the new component. The table contents depend on the component type, and not all variables need to be specified.
 
 ### Getting Components
 
@@ -30,7 +33,10 @@ To retrieve the first Transform component of an Entity X one may write the follo
 Component = X:GetComponent(Component.TRANSFORM, 0)
 ```
 
-The Entity:GetComponent function takes in two arguments, the first argument is the type of component to be added and the second argument is the index of the component to be retrieved. The second argument is optional.
+The Entity:GetComponent function takes two arguments:
+
+ * The first argument is the type of component to be retrieved.
+ * The second argument is the index of the component to be retrieved. The second argument is optional.
 
 ### Removing Components
 
@@ -40,4 +46,7 @@ To remove the first Transform component of an Entity X one may write the followi
 X:RemoveComponent(Component.TRANSFORM, 0)
 ```
 
-The Entity:RemoveComponent function takes in two arguments, the first argument is the type of component to be removed and the second argument is the index of the component to be removed. The second argument is optional.
+The Entity:RemoveComponent function takes two arguments:
+
+ * The first argument is the type of component to be removed.
+ * The second argument is the index of the component to be removed. The second argument is optional.
