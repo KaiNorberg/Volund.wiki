@@ -3,7 +3,7 @@
 To create an Entity called X the following can be written:
 
 ```java
-X = Entity:new()
+X = Scene:CreateEntity()
 ```
 ### Deleting Entities
 
